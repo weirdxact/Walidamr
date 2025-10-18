@@ -1,0 +1,55 @@
+.lightning-title {
+  font-size: 4rem;
+  font-weight: bold;
+  text-align: center;
+  letter-spacing: 2px;
+  margin-bottom: 48px;
+  color: #fff;
+  text-shadow:
+    0 0 16px #fff,
+    0 0 32px #00f0ff,
+    0 0 48px #00e8ff,
+    0 0 64px #00d5ff;
+  animation: lightning-flicker 1.6s infinite;
+}
+
+@keyframes lightning-flicker {
+  0%, 100% { opacity: 1; text-shadow:
+    0 0 16px #fff,
+    0 0 32px #00f0ff,
+    0 0 48px #00e8ff,
+    0 0 64px #00d5ff; }
+  2% { opacity: 0.7; text-shadow:
+    0 0 8px #fff,
+    0 0 16px #00f0ff,
+    0 0 24px #00e8ff,
+    0 0 32px #00d5ff; }
+  4% { opacity: 1; }
+  8% { opacity: 0.6; text-shadow:
+    0 0 4px #fff,
+    0 0 8px #00f0ff,
+    0 0 12px #00e8ff,
+    0 0 16px #00d5ff; }
+  10% { opacity: 1; }
+  12% { opacity: 0.8; }
+  14% { opacity: 1; }
+  16% { opacity: 0.5; }
+  18% { opacity: 1; }
+  20% { opacity: 0.9; }
+  22% { opacity: 1; }
+  24% { opacity: 0.8; }
+  26% { opacity: 1; }
+  28% { opacity: 0.7; }
+  30% { opacity: 1; }
+  32% { opacity: 0.9; }
+  34% { opacity: 1; }
+  36% { opacity: 0.8; }
+  38% { opacity: 1; }
+  40%, 99% { opacity: 1; }
+}
+body {
+  background-image: url('https://i.pinimg.com/1200x/9e/c0/92/9ec092d0a6dada6f6a2b9cfaaec06ccd.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+}
